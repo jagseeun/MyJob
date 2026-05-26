@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.env
+.env.local
+.vercel
+*.tsbuildinfo
+dev-server.*.log
+screenshot-*.png
+.chrome-profile-*
